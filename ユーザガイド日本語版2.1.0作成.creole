@@ -27,6 +27,8 @@ https://github.com/codeigniter-jp/ci-ja/commit/2806141603b9436d29a6bbadf4231dbbb
 変更点は https://gist.github.com/1211083 および 
 https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76a1127f27...2806141603b9436d29a6bbadf4231dbbbcf1435d を参照してください。
 
+上記のファイルの差分を見て、変更点を user_guide_ja/ にあるユーザガイド日本語版に反映させてください。
+
 * changelog.html
 * database/active_record.html
 * database/configuration.html
@@ -38,7 +40,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 * helpers/date_helper.html
 * helpers/form_helper.html
 * helpers/string_helper.html
-* helpers/url_helper.html
+* 済み helpers/url_helper.html
 * installation/downloads.html
 * 済み installation/index.html
 * installation/upgrade_201.html
