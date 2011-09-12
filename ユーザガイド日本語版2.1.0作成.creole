@@ -2,6 +2,12 @@
 
 **日本 CodeIgniter ユーザ会では、ユーザガイドの翻訳作業を手伝ってくれる方を募集しています。ご協力いただける方は、[[メーリングリスト|http://codeigniter.jp/mailinglist]] までお知らせください。**
 
+== 参考 ==
+ただし、GitHub へ移行する前のものです。
+* [[CodeIgniter2 のユーザガイドの日本語化に参加する (BitBucket 編)|http://akagi.jp/blog/archives/1828.html]]
+* [[あなたがCodeIgniter日本語化に参加することで変わること|http://e2esound.net/blog/article/6]]
+* [[CodeIgniterのユーザガイド日本語版 2.0.2翻訳作業に参加しました|http://fk2000.toypark.in/seezoo/index.php/blog/article/6]]
+
 == 事前準備(2.1.0 リリース以前) ==
 これ以降は、2.1.0 がリリースされる前の作業についてです。リリース後は無視してください。
 
@@ -19,7 +25,8 @@
 ** 検索フォームの value を "codeigniter.jp/user_guide_ja/" に変更します。
 
 === 翻訳対象ファイルのリスト ===
-変更点を反映し、一通り翻訳が完了したものはファイル名の左に「済み」と記載してください。誰がどのファイルを翻訳するという割り当てはしませんので、他の人と作業が重複するのが嫌な場合は、ファイル名の左に「作業中」と記載してください。
+* 変更点を反映し、一通り翻訳が完了したものはファイル名の左に「済み」と記載してください。
+* 誰がどのファイルを翻訳するという割り当てはしませんので、他の人と作業が重複するのが嫌な場合は、ファイル名の左に「作業中」と記載してください。
 
 ==== 2011/09/12 本家をマージ ====
 https://github.com/codeigniter-jp/ci-ja/commit/2806141603b9436d29a6bbadf4231dbbbcf1435d
@@ -29,28 +36,28 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 
 上記のファイルの差分を見て、変更点を user_guide_ja/ にあるユーザガイド日本語版に反映させてください。
 
-* changelog.html
-* database/active_record.html
-* database/configuration.html
-* database/utilities.html
-* general/cli.html
-* general/common_functions.html
-* general/profiling.html
-* general/requirements.html
-* helpers/date_helper.html
-* helpers/form_helper.html
-* helpers/string_helper.html
-* 済み helpers/url_helper.html
-* installation/downloads.html
-* 済み installation/index.html
-* installation/upgrade_201.html
-* installation/upgrade_210.html
-* libraries/cart.html
-* libraries/file_uploading.html
-* libraries/form_validation.html
-* libraries/input.html
-* libraries/loader.html
-* libraries/output.html
-* libraries/security.html
-* libraries/user_agent.html
-* overview/appflow.html
+# changelog.html
+# database/active_record.html
+# database/configuration.html
+# database/utilities.html
+# general/cli.html
+# general/common_functions.html
+# general/profiling.html
+# general/requirements.html
+# helpers/date_helper.html
+# helpers/form_helper.html
+# helpers/string_helper.html
+# 済み helpers/url_helper.html
+# installation/downloads.html
+# 済み installation/index.html
+# installation/upgrade_201.html
+# installation/upgrade_210.html
+# libraries/cart.html
+# libraries/file_uploading.html
+# libraries/form_validation.html
+# libraries/input.html
+# libraries/loader.html
+# libraries/output.html
+# libraries/security.html
+# libraries/user_agent.html
+# overview/appflow.html
