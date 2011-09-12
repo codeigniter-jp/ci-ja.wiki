@@ -1,0 +1,51 @@
+= ユーザガイド日本語版 2.1.0 の作成 =
+
+**日本 CodeIgniter ユーザ会では、ユーザガイドの翻訳作業を手伝ってくれる方を募集しています。ご協力いただける方は、[[メーリングリスト|http://codeigniter.jp/mailinglist]] までお知らせください。**
+
+== 事前準備(2.1.0 リリース以前) ==
+これ以降は、2.1.0 がリリースされる前の作業についてです。リリース後は無視してください。
+
+不定期に本家である [[CodeIgniter|https://github.com/EllisLab/CodeIgniter]] をマージし、翻訳を進めます。
+
+=== 注意 ===
+* [[ユーザガイド日本語版執筆基準]] および、この注意をよく読んでください。
+* 訳の不統一がありましたら、[[ユーザガイド日本語版執筆基準]] に追記し、翻訳者全員で共有します。
+* 本家 [[CodeIgniter|https://github.com/EllisLab/CodeIgniter]] の英語のユーザガイドの記述の誤りは、まず、本家にバグレポートし([[本家へのバグ報告]] 参照)、本家のユーザガイドを修正してください。本家リポジトリで修正されていない誤りの修正は「訳注」として記載してください。
+* 今後の作業を楽に行うため、できる限り、本家の英語のユーザガイドと行数を合わせてください。
+* 翻訳作業に関するコミュニケーションは、[[メーリングリスト|http://codeigniter.jp/mailinglist]] にて行います。
+* 翻訳作業に参加するには、GitHub のリポジトリへの書き込み権限が必要です。メーリングリストにて GitHub のアカウント名を知らせ、書き込み権限を取得してください。
+* 新規ファイルでは
+** 下の Copyright の行に、「<br />Japanese Translation: <a href="http://codeigniter.jp/">CodeIgniter Users Group in Japan</a>」を追加します。
+** 検索フォームの value を "codeigniter.jp/user_guide_ja/" に変更します。
+
+=== 翻訳対象ファイルのリスト ===
+一通り翻訳が完了したものはファイル名の左に「済み」と記載してください。
+
+==== 2011/09/12 本家をマージ ====
+https://github.com/codeigniter-jp/ci-ja/commit/2806141603b9436d29a6bbadf4231dbbbcf1435d
+
+* changelog.html
+* database/active_record.html
+* database/configuration.html
+* database/utilities.html
+* general/cli.html
+* general/common_functions.html
+* general/profiling.html
+* general/requirements.html
+* helpers/date_helper.html
+* helpers/form_helper.html
+* helpers/string_helper.html
+* helpers/url_helper.html
+* installation/downloads.html
+* installation/index.html
+* installation/upgrade_201.html
+* installation/upgrade_210.html
+* libraries/cart.html
+* libraries/file_uploading.html
+* libraries/form_validation.html
+* libraries/input.html
+* libraries/loader.html
+* libraries/output.html
+* libraries/security.html
+* libraries/user_agent.html
+* overview/appflow.html
