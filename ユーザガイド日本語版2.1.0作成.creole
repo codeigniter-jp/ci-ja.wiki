@@ -24,6 +24,8 @@
 ==== 2011/09/12 本家をマージ ====
 https://github.com/codeigniter-jp/ci-ja/commit/2806141603b9436d29a6bbadf4231dbbbcf1435d
 
+変更点は https://gist.github.com/1211083 参照
+
 * changelog.html
 * database/active_record.html
 * database/configuration.html
