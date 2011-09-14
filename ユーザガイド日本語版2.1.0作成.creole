@@ -54,7 +54,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 # 済み installation/index.html
 # 済み installation/upgrade_201.html
 # installation/upgrade_210.html
-# libraries/cart.html
+# 済み libraries/cart.html
 # libraries/file_uploading.html
 # libraries/form_validation.html
 # libraries/input.html
