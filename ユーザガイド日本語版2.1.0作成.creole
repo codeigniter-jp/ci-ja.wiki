@@ -3,7 +3,9 @@
 **日本 CodeIgniter ユーザ会では、ユーザガイドの翻訳作業を手伝ってくれる方を募集しています。ご協力いただける方は、[[メーリングリスト|http://codeigniter.jp/mailinglist]] までお知らせください。**
 
 == 参考 ==
-ただし、GitHub へ移行する前のものです。
+* [[CodeIgniter のユーザガイドの翻訳に参加しよう！|http://d.hatena.ne.jp/Kenji_s/20110914/1315999569]]
+
+以下は GitHub へ移行する前のものです。
 * [[CodeIgniter2 のユーザガイドの日本語化に参加する (BitBucket 編)|http://akagi.jp/blog/archives/1828.html]]
 * [[あなたがCodeIgniter日本語化に参加することで変わること|http://e2esound.net/blog/article/6]]
 * [[CodeIgniterのユーザガイド日本語版 2.0.2翻訳作業に参加しました|http://fk2000.toypark.in/seezoo/index.php/blog/article/6]]
