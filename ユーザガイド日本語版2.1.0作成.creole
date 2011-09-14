@@ -59,7 +59,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 # libraries/form_validation.html
 # libraries/input.html
 # libraries/loader.html
-# libraries/output.html
+# 済み libraries/output.html
 # libraries/security.html
-# libraries/user_agent.html
+# 済み libraries/user_agent.html
 # 済み overview/appflow.html
