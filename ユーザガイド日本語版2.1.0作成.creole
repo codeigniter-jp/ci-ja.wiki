@@ -45,7 +45,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 # 済み general/cli.html
 # 済み general/common_functions.html
 # 済み general/profiling.html
-# general/requirements.html
+# 済み general/requirements.html
 # helpers/date_helper.html
 # helpers/form_helper.html
 # helpers/string_helper.html
