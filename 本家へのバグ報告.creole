@@ -6,6 +6,7 @@
 * [[#271 User Guide: Prev/Next Topic links on helper pages are not correct|https://bitbucket.org/ellislab/codeigniter-reactor/issue/271/user-guide-prev-next-topic-links-on-helper]] → https://github.com/EllisLab/CodeIgniter/issues/22
 * [[#147 Update_Batch Manual infomation|https://bitbucket.org/ellislab/codeigniter-reactor/issue/147/update_batch-manual-infomation]] → https://github.com/EllisLab/CodeIgniter/issues/21
 ** https://github.com/EllisLab/CodeIgniter/issues/286
+** 2011/09/18 マージされる https://github.com/EllisLab/CodeIgniter/pull/448
 
 == その他 ==
 * [[cannot override "query_toggle_count"|https://github.com/EllisLab/CodeIgniter/issues/318]]
