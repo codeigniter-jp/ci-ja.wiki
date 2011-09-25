@@ -1,0 +1,15 @@
+本家にバグ報告したものは、ここに追加してください。
+
+==  ユーザガイド ==
+* [[#355 User Guide: Input Class Out-of-Dated and Wrong Samples|https://bitbucket.org/ellislab/codeigniter-reactor/issue/355/user-guide-input-class-out-of-dated-and]]
+** 2011/08/20 マージされる https://github.com/EllisLab/CodeIgniter/issues/176
+* [[#271 User Guide: Prev/Next Topic links on helper pages are not correct|https://bitbucket.org/ellislab/codeigniter-reactor/issue/271/user-guide-prev-next-topic-links-on-helper]] → https://github.com/EllisLab/CodeIgniter/issues/22
+* [[#147 Update_Batch Manual infomation|https://bitbucket.org/ellislab/codeigniter-reactor/issue/147/update_batch-manual-infomation]] → https://github.com/EllisLab/CodeIgniter/issues/21
+** https://github.com/EllisLab/CodeIgniter/issues/286
+
+== その他 ==
+* [[cannot override "query_toggle_count"|https://github.com/EllisLab/CodeIgniter/issues/318]]
+* [[#388 $this->db->escape_like_str() bug|https://bitbucket.org/ellislab/codeigniter-reactor/issue/388/this-db-escape_like_str-bug]] → https://github.com/EllisLab/CodeIgniter/issues/136
+* [[#245 typo in Active Record Class language key|https://bitbucket.org/ellislab/codeigniter-reactor/issue/245/typo-in-active-record-class-language-key]]
+** 2011/08/10 マージされる https://github.com/EllisLab/CodeIgniter/commit/fcb8c9ebe9aa6725ed8a899a1db0c2728974a86f
+* [[#13 message() of Email class breaks email body|https://bitbucket.org/ellislab/codeigniter-reactor/issue/13/message-of-email-class-breaks-email-body]] → https://github.com/EllisLab/CodeIgniter/issues/86
