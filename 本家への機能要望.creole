@@ -1,0 +1,4 @@
+本家に機能要望したものは、ここに追加してください。
+
+* [[helper function for htmlspecialchars()|http://codeigniter.uservoice.com/forums/40508-codeigniter-reactor/suggestions/1965747-helper-function-for-htmlspecialchars-?ref=title]]
+** 2011/08/25 マージされる https://github.com/EllisLab/CodeIgniter/pull/291
