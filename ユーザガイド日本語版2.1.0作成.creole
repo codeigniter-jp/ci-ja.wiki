@@ -49,7 +49,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 # 済み general/requirements.html
 # helpers/date_helper.html
 # 済み helpers/form_helper.html
-# helpers/string_helper.html
+# 済み helpers/string_helper.html
 # 済み helpers/url_helper.html
 # 済み installation/downloads.html
 # 済み installation/index.html
