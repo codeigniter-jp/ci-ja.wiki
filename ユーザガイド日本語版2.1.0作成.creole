@@ -61,6 +61,6 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 # 済み libraries/input.html
 # 済み libraries/loader.html
 # 済み libraries/output.html
-# libraries/security.html
+# 済み libraries/security.html
 # 済み libraries/user_agent.html
 # 済み overview/appflow.html
