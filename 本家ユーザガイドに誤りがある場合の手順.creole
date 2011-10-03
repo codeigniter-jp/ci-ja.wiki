@@ -1,6 +1,6 @@
-本家 CodeIgniter の英語のユーザガイドの記述の誤りは、まず、本家にバグレポートし本家のユーザガイドを修正します。本家リポジトリで修正されていない誤りの修正は「訳注」として記載します。
+本家  [[CodeIgniter|https://github.com/EllisLab/CodeIgniter]]  の英語のユーザガイドの記述の誤りは、まず、本家にバグレポートし本家のユーザガイドを修正します。本家リポジトリで修正されていない誤りの修正は「訳注」として記載します。
 
-# 本家の最新のファイルを確認する
+# 本家の最新のファイルを確認する https://github.com/EllisLab/CodeIgniter/tree/develop/user_guide
 # 修正済 → 日本語版も修正する(終了)
  　未修正 → 次へ
 # 本家に pull request する
