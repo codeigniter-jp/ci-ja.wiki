@@ -39,7 +39,7 @@ https://github.com/codeigniter-jp/ci-ja/compare/30353f2518af3f130fc4654f57700d76
 
 上記のファイルの差分を見て、変更点を user_guide_ja/ にあるユーザガイド日本語版に反映させてください。
 
-# 作業中 changelog.html
+# changelog.html
 # 済み database/active_record.html
 # 済み database/configuration.html
 # 済み database/utilities.html
