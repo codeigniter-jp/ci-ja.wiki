@@ -32,6 +32,7 @@
 * 翻訳作業に参加した人は、user_guide_ja/CREDITS.txt の自分が参加したバージョンのところに、自分の名前を追加してください。
 
 ==== 2011/10/06 本家をマージ ====
+https://github.com/codeigniter-jp/ci-ja/commit/57549a5f00fbe5ac42a233faf9fc88a8e1d52bad
 HTML のユーザガイドの最終版までマージ
 
 変更点 https://gist.github.com/1267218
