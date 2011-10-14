@@ -82,7 +82,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # helpers/xml_helper.rst
 # 済み index.rst
 # installation/downloads.rst
-# installation/index.rst
+# 済み installation/index.rst
 # installation/troubleshooting.rst
 # installation/upgrade_120.rst
 # installation/upgrade_130.rst
