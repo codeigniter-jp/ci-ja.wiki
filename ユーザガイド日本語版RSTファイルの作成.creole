@@ -45,7 +45,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # general/errors.rst
 # general/helpers.rst
 # general/hooks.rst
-# general/index.rst
+# 済み general/index.rst
 # general/libraries.rst
 # general/managing_apps.rst
 # general/models.rst
@@ -68,7 +68,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # helpers/file_helper.rst
 # helpers/form_helper.rst
 # helpers/html_helper.rst
-# helpers/index.rst
+# 済み helpers/index.rst
 # helpers/inflector_helper.rst
 # helpers/language_helper.rst
 # helpers/number_helper.rst
@@ -120,7 +120,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # libraries/form_validation.rst
 # libraries/ftp.rst
 # libraries/image_lib.rst
-# libraries/index.rst
+# 済み libraries/index.rst
 # libraries/input.rst
 # libraries/javascript.rst
 # libraries/language.rst
@@ -138,7 +138,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # libraries/user_agent.rst
 # libraries/xmlrpc.rst
 # libraries/zip.rst
-# license.rst
+# 済み license.rst
 # overview/appflow.rst
 # overview/at_a_glance.rst
 # overview/cheatsheets.rst
