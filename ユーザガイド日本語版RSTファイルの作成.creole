@@ -61,7 +61,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # helpers/array_helper.rst
 # helpers/captcha_helper.rst
 # helpers/cookie_helper.rst
-# helpers/date_helper.rst
+# 未翻訳 helpers/date_helper.rst
 # helpers/directory_helper.rst
 # helpers/download_helper.rst
 # helpers/email_helper.rst
