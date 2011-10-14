@@ -22,7 +22,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # database/fields.rst
 # database/forge.rst
 # database/helpers.rst
-# database/index.rst
+# 済み database/index.rst
 # database/queries.rst
 # database/results.rst
 # database/table_data.rst
