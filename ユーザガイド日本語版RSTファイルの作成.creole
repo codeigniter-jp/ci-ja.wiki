@@ -145,7 +145,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # overview/features.rst
 # overview/getting_started.rst
 # overview/goals.rst
-# overview/index.rst
+# 済み overview/index.rst
 # 済み overview/mvc.rst
 # tutorial/conclusion.rst
 # tutorial/create_news_items.rst
