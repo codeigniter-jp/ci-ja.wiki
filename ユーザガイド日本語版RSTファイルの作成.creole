@@ -136,7 +136,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # libraries/unit_testing.rst
 # libraries/uri.rst
 # libraries/user_agent.rst
-# libraries/xmlrpc.rst
+# 未翻訳 libraries/xmlrpc.rst
 # libraries/zip.rst
 # 済み license.rst
 # overview/appflow.rst
