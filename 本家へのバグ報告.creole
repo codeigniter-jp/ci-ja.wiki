@@ -6,7 +6,8 @@
 * [[#510: user guide: Cheatsheets is out of date|https://github.com/EllisLab/CodeIgniter/issues/510]]
 
 === 本家マージ済み ===
-* [[#271 User Guide: Prev/Next Topic links on helper pages are not correct|https://bitbucket.org/ellislab/codeigniter-reactor/issue/271/user-guide-prev-next-topic-links-on-helper]] → https://github.com/EllisLab/CodeIgniter/issues/22 → Sphinx への移行で自動生成されるようになり修正不要に
+* [[#271 User Guide: Prev/Next Topic links on helper pages are not correct|https://bitbucket.org/ellislab/codeigniter-reactor/issue/271/user-guide-prev-next-topic-links-on-helper]] → https://github.com/EllisLab/CodeIgniter/issues/22
+** Sphinx への移行で自動生成されるようになり修正不要に
 * [[#575: user guide: Line Break for L165|https://github.com/EllisLab/CodeIgniter/pull/575]]
 * [[#147 Update_Batch Manual infomation|https://bitbucket.org/ellislab/codeigniter-reactor/issue/147/update_batch-manual-infomation]] → https://github.com/EllisLab/CodeIgniter/issues/21
 ** https://github.com/EllisLab/CodeIgniter/issues/286
