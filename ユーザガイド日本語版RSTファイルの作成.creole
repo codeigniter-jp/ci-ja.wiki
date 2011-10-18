@@ -43,7 +43,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # general/drivers.rst
 # general/environments.rst
 # general/errors.rst
-# general/helpers.rst
+# 済み general/helpers.rst
 # general/hooks.rst
 # 済み general/index.rst
 # general/libraries.rst
