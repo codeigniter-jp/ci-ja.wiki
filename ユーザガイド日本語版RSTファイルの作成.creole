@@ -1,6 +1,6 @@
 CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しました。そのためSphinxのソースファイルとなるRSTファイルを作成します。
 
-* user_guide_src/source/ にある英語のRSTファイルを翻訳し、user_guide_ja_src/source/ に日本語のRSTファイルを作成します。
+* [[user_guide_src/source/|https://github.com/codeigniter-jp/ci-ja/tree/develop/user_guide_src/source]] にある英語のRSTファイルを翻訳し、[[user_guide_ja_src/source/|https://github.com/codeigniter-jp/ci-ja/tree/develop/user_guide_ja_src/source]] に日本語のRSTファイルを作成します。
 * 日本語のRSTファイルは既存のHTMLファイルから自動生成で作成されていますので、それを編集し、
 ** フォーマットを合わせます
 ** 英語のRSTファイルと行数を合わせます
@@ -10,7 +10,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 * 翻訳まで作業が完了したものはファイル名の左に「済み」と記載してください。
 * 翻訳のみ未完了の場合は、ファイル名の左に「未翻訳」と記載してください。
 * 誰がどのファイルを担当するという割り当てはしませんので、他の人と作業が重複するのが嫌な場合は、ファイル名の左に「作業中」と記載してください。
-* 作業に参加した人は、user_guide_ja_src/source/CREDITS.txt のバージョン 2.1.0 のところに、自分の名前を追加してください。
+* 作業に参加した人は、[[user_guide_ja_src/source/CREDITS.txt|https://github.com/codeigniter-jp/ci-ja/blob/develop/user_guide_ja_src/source/CREDITS.txt]] のバージョン 2.1.0 のところに、自分の名前を追加してください。
 
 # changelog.rst
 # database/active_record.rst
