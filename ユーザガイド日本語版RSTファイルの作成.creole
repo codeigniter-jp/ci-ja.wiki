@@ -12,7 +12,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 * 誰がどのファイルを担当するという割り当てはしませんので、他の人と作業が重複するのが嫌な場合は、ファイル名の左に「作業中」と記載してください。
 * 作業に参加した人は、[[user_guide_ja_src/source/CREDITS.txt|https://github.com/codeigniter-jp/ci-ja/blob/develop/user_guide_ja_src/source/CREDITS.txt]] のバージョン 2.1.0 のところに、自分の名前を追加してください。
 
-# changelog.rst
+# 未翻訳 changelog.rst
 # database/active_record.rst
 # database/caching.rst
 # database/call_function.rst
