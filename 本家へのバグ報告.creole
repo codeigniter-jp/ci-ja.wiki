@@ -5,6 +5,7 @@
 * [[#510: user guide: Cheatsheets is out of date|https://github.com/EllisLab/CodeIgniter/issues/510]]
 
 === 本家マージ済み ===
+* [[#601: fix RST format and typo|https://github.com/EllisLab/CodeIgniter/pull/601]]
 * [[#592: fix changelog difference between HTML and RST|https://github.com/EllisLab/CodeIgniter/pull/592]]
 ** 2011/10/19 マージされる
 * [[#271 User Guide: Prev/Next Topic links on helper pages are not correct|https://bitbucket.org/ellislab/codeigniter-reactor/issue/271/user-guide-prev-next-topic-links-on-helper]] → https://github.com/EllisLab/CodeIgniter/issues/22
