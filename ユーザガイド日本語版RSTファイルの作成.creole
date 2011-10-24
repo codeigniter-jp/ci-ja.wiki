@@ -76,7 +76,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # helpers/security_helper.rst
 # helpers/smiley_helper.rst
 # 済み helpers/string_helper.rst
-# helpers/text_helper.rst
+# 済み helpers/text_helper.rst
 # helpers/typography_helper.rst
 # helpers/url_helper.rst
 # helpers/xml_helper.rst
