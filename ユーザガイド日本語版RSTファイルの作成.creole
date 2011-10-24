@@ -13,7 +13,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 * 作業に参加した人は、[[user_guide_ja_src/source/CREDITS.txt|https://github.com/codeigniter-jp/ci-ja/blob/develop/user_guide_ja_src/source/CREDITS.txt]] のバージョン 2.1.0 のところに、自分の名前を追加してください。
 
 # 未翻訳 changelog.rst
-# database/active_record.rst
+# 未翻訳 database/active_record.rst
 # database/caching.rst
 # database/call_function.rst
 # database/configuration.rst
