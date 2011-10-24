@@ -133,7 +133,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # libraries/table.rst
 # libraries/trackback.rst
 # libraries/typography.rst
-# libraries/unit_testing.rst
+# 未翻訳 libraries/unit_testing.rst
 # libraries/uri.rst
 # libraries/user_agent.rst
 # 未翻訳 libraries/xmlrpc.rst
