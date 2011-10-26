@@ -1,6 +1,7 @@
 本家にバグ報告したものは、ここに追加してください。
 
 ==  ユーザガイド ==
+* [[#622: fix user guide active_record.rst formatting, remove old PHP 5 note|https://github.com/EllisLab/CodeIgniter/pull/622]]
 * [[#517: user guide: nice_date() Example error|https://github.com/EllisLab/CodeIgniter/pull/517]]
 * [[#510: user guide: Cheatsheets is out of date|https://github.com/EllisLab/CodeIgniter/issues/510]]
 
