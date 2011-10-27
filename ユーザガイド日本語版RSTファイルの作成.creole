@@ -114,7 +114,7 @@ CodeIgniterのユーザガイドがHTMLファイルからSphinxに移行しま�
 # libraries/calendar.rst
 # libraries/cart.rst
 # libraries/config.rst
-# libraries/email.rst
+# 未翻訳 libraries/email.rst
 # libraries/encryption.rst
 # libraries/file_uploading.rst
 # libraries/form_validation.rst
