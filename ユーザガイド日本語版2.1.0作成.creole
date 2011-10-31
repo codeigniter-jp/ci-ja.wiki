@@ -27,21 +27,21 @@
 変更点 https://gist.github.com/1319303
 
 # 未翻訳 changelog.html
-# database/active_record.html
-# database/caching.html
-# database/call_function.html
+# 済み database/active_record.html
+# 済み database/caching.html
+# 済み database/call_function.html
 # 済み database/configuration.html
-# database/connecting.html
-# database/examples.html
-# database/fields.html
-# database/forge.html
-# database/helpers.html
-# database/index.html
-# database/queries.html
+# 済み database/connecting.html
+# 済み database/examples.html
+# 済み database/fields.html
+# 済み database/forge.html
+# 済み database/helpers.html
+# 済み database/index.html
+# 済み database/queries.html
 # database/results.html
-# database/table_data.html
-# database/transactions.html
-# database/utilities.html
+# 済み database/table_data.html
+# 済み database/transactions.html
+# 済み database/utilities.html
 # doc_style/index.html
 # general/alternative_php.html
 # general/ancillary_classes.html
