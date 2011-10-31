@@ -26,7 +26,7 @@
 
 変更点 https://gist.github.com/1319303
 
-# changelog.html
+# 未翻訳 changelog.html
 # database/active_record.html
 # database/caching.html
 # database/call_function.html
