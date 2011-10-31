@@ -30,7 +30,7 @@
 # database/active_record.html
 # database/caching.html
 # database/call_function.html
-# database/configuration.html
+# 済み database/configuration.html
 # database/connecting.html
 # database/examples.html
 # database/fields.html
