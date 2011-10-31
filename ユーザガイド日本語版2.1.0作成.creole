@@ -71,26 +71,26 @@
 # 済み general/styleguide.html
 # 済み general/urls.html
 # 済み general/views.html
-# helpers/array_helper.html
-# helpers/captcha_helper.html
-# helpers/cookie_helper.html
-# helpers/date_helper.html
-# helpers/directory_helper.html
-# helpers/download_helper.html
-# helpers/email_helper.html
-# helpers/file_helper.html
-# helpers/form_helper.html
-# helpers/html_helper.html
-# helpers/inflector_helper.html
-# helpers/language_helper.html
-# helpers/number_helper.html
-# helpers/path_helper.html
-# helpers/security_helper.html
-# helpers/smiley_helper.html
+# 済み helpers/array_helper.html
+# 済み helpers/captcha_helper.html
+# 済み helpers/cookie_helper.html
+# 済み helpers/date_helper.html
+# 済み helpers/directory_helper.html
+# 済み helpers/download_helper.html
+# 済み helpers/email_helper.html
+# 済み helpers/file_helper.html
+# 済み helpers/form_helper.html
+# 済み helpers/html_helper.html
+# 済み helpers/inflector_helper.html
+# 済み helpers/language_helper.html
+# 済み helpers/number_helper.html
+# 済み helpers/path_helper.html
+# 済み helpers/security_helper.html
+# 済み helpers/smiley_helper.html
 # helpers/string_helper.html
-# helpers/text_helper.html
-# helpers/typography_helper.html
-# helpers/url_helper.html
+# 済み helpers/text_helper.html
+# 済み helpers/typography_helper.html
+# 済み helpers/url_helper.html
 # helpers/xml_helper.html
 # index.html
 # installation/downloads.html
