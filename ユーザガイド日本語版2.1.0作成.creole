@@ -42,35 +42,35 @@
 # 済み database/table_data.html
 # 済み database/transactions.html
 # 済み database/utilities.html
-# doc_style/index.html
-# general/alternative_php.html
-# general/ancillary_classes.html
-# general/autoloader.html
-# general/caching.html
-# general/cli.html
-# general/common_functions.html
-# general/controllers.html
-# general/core_classes.html
-# general/creating_drivers.html
-# general/creating_libraries.html
-# general/credits.html
-# general/drivers.html
-# general/environments.html
-# general/errors.html
-# general/helpers.html
-# general/hooks.html
-# general/libraries.html
-# general/managing_apps.html
-# general/models.html
-# general/profiling.html
-# general/quick_reference.html
-# general/requirements.html
-# general/reserved_names.html
-# general/routing.html
-# general/security.html
-# general/styleguide.html
-# general/urls.html
-# general/views.html
+# 済み doc_style/index.html
+# 済み general/alternative_php.html
+# 済み general/ancillary_classes.html
+# 済み general/autoloader.html
+# 済み general/caching.html
+# 済み general/cli.html
+# 済み general/common_functions.html
+# 済み general/controllers.html
+# 済み general/core_classes.html
+# 済み general/creating_drivers.html
+# 済み general/creating_libraries.html
+# 済み general/credits.html
+# 済み general/drivers.html
+# 済み general/environments.html
+# 済み general/errors.html
+# 済み general/helpers.html
+# 済み general/hooks.html
+# 済み general/libraries.html
+# 済み general/managing_apps.html
+# 済み general/models.html
+# 済み general/profiling.html
+# 済み general/quick_reference.html
+# 済み general/requirements.html
+# 済み general/reserved_names.html
+# 済み general/routing.html
+# 済み general/security.html
+# 済み general/styleguide.html
+# 済み general/urls.html
+# 済み general/views.html
 # helpers/array_helper.html
 # helpers/captcha_helper.html
 # helpers/cookie_helper.html
