@@ -149,16 +149,16 @@
 # 済み libraries/user_agent.html
 # 済み libraries/xmlrpc.html
 # 済み libraries/zip.html
-# license.html
+# 済み license.html
 # nav/nav.js
 # overview/appflow.html
-# overview/at_a_glance.html
-# overview/cheatsheets.html
-# overview/features.html
-# overview/getting_started.html
-# overview/goals.html
-# overview/index.html
-# overview/mvc.html
+# 済み overview/at_a_glance.html
+# 済み overview/cheatsheets.html
+# 済み overview/features.html
+# 済み overview/getting_started.html
+# 済み overview/goals.html
+# 済み overview/index.html
+# 済み overview/mvc.html
 # toc.html
 # tutorial/conclusion.html
 # tutorial/create_news_items.html
