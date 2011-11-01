@@ -1,7 +1,7 @@
 本家にバグ報告したものは、ここに追加してください。
 
 ==  ユーザガイド ==
-* [[#640: fixed user_guide/database/results.html in Release/2.1.0|https://github.com/EllisLab/CodeIgniter/pull/640]]
+* [[#640: fix user_guide/database/results.html, unmodified variable '$user' to '$row'|https://github.com/EllisLab/CodeIgniter/pull/640]]
 * [[#622: fix user guide active_record.rst formatting, remove old PHP 5 note|https://github.com/EllisLab/CodeIgniter/pull/622]]
 * [[#517: user guide: nice_date() Example error|https://github.com/EllisLab/CodeIgniter/pull/517]]
 * [[#510: user guide: Cheatsheets is out of date|https://github.com/EllisLab/CodeIgniter/issues/510]]
