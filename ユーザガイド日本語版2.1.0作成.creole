@@ -22,6 +22,16 @@
 * 誰がどのファイルを翻訳するという割り当てはしませんので、他の人と作業が重複するのが嫌な場合は、ファイル名の左に「作業中」と記載してください。
 * 翻訳作業に参加した人は、user_guide_ja/CREDITS.txt の自分が参加したバージョンのところに、自分の名前を追加してください。
 
+==== 2011/11/02 本家をマージ ====
+
+変更点 https://gist.github.com/1330954
+
+# changelog.html
+# database/active_record.html
+# database/results.html
+# general/common_functions.html
+# installation/upgrade_210.html
+
 ==== 2011/10/27 本家をマージ ====
 
 変更点 https://gist.github.com/1319303
@@ -166,13 +176,3 @@
 # tutorial/index.html
 # tutorial/news_section.html
 # tutorial/static_pages.html
-
-==== 2011/11/2 本家をマージ ====
-
-変更点 https://gist.github.com/1330954
-
-# changelog.html
-# database/active_record.html
-# database/results.html
-# general/common_functions.html
-# installation/upgrade_210.html
