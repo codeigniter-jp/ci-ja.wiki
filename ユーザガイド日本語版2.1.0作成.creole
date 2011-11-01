@@ -166,3 +166,13 @@
 # tutorial/index.html
 # tutorial/news_section.html
 # tutorial/static_pages.html
+
+==== 2011/11/2 本家をマージ ====
+
+変更点 https://gist.github.com/1330954
+
+# changelog.html
+# database/active_record.html
+# database/results.html
+# general/common_functions.html
+# installation/upgrade_210.html
