@@ -160,7 +160,7 @@
 # 済み libraries/xmlrpc.html
 # 済み libraries/zip.html
 # 済み license.html
-# nav/nav.js
+# 済み nav/nav.js
 # overview/appflow.html
 # 済み overview/at_a_glance.html
 # 済み overview/cheatsheets.html
@@ -169,7 +169,7 @@
 # 済み overview/goals.html
 # 済み overview/index.html
 # 済み overview/mvc.html
-# toc.html
+# 済み toc.html
 # tutorial/conclusion.html
 # tutorial/create_news_items.html
 # tutorial/hard_coded_pages.html
