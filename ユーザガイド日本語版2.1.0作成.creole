@@ -102,8 +102,8 @@
 # 済み helpers/typography_helper.html
 # 済み helpers/url_helper.html
 # helpers/xml_helper.html
-# index.html
-# installation/downloads.html
+# 済み index.html
+# 済み installation/downloads.html
 # 済み installation/index.html
 # 済み installation/troubleshooting.html
 # 済み installation/upgrade_120.html
