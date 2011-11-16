@@ -26,7 +26,7 @@
 変更点 https://gist.github.com/1367006
 
 # changelog.html
-# database/active_record.html
+# 済み database/active_record.html
 # installation/downloads.html
 # installation/upgrade_203.html
 # libraries/input.html
@@ -37,7 +37,7 @@
 変更点 https://gist.github.com/1330954
 
 # changelog.html
-# database/active_record.html
+# 済み database/active_record.html
 # database/results.html
 # general/common_functions.html
 # installation/upgrade_210.html
