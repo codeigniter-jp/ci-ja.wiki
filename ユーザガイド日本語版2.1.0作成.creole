@@ -27,7 +27,7 @@
 
 # changelog.html
 # 済み database/active_record.html
-# installation/downloads.html
+# 済み installation/downloads.html
 # installation/upgrade_203.html
 # libraries/input.html
 # libraries/pagination.html
