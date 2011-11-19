@@ -149,7 +149,7 @@
 # 済み libraries/encryption.html
 # 済み libraries/file_uploading.html
 # libraries/form_validation.html
-# libraries/ftp.html
+# 済み libraries/ftp.html
 # 済み libraries/image_lib.html
 # 済み libraries/input.html
 # 済み libraries/javascript.html
@@ -171,7 +171,7 @@
 # 済み libraries/zip.html
 # 済み license.html
 # 済み nav/nav.js
-# overview/appflow.html
+# 済み overview/appflow.html
 # 済み overview/at_a_glance.html
 # 済み overview/cheatsheets.html
 # 済み overview/features.html
