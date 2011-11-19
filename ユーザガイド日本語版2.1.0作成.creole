@@ -107,11 +107,11 @@
 # 済み helpers/path_helper.html
 # 済み helpers/security_helper.html
 # 済み helpers/smiley_helper.html
-# helpers/string_helper.html
+# 済み helpers/string_helper.html
 # 済み helpers/text_helper.html
 # 済み helpers/typography_helper.html
 # 済み helpers/url_helper.html
-# 済み helpers/xml_helper.html
+# helpers/xml_helper.html
 # 済み index.html
 # 済み installation/downloads.html
 # 済み installation/index.html
