@@ -38,7 +38,7 @@
 
 # changelog.html
 # 済み database/active_record.html
-# database/results.html
+# 済み database/results.html
 # general/common_functions.html
 # installation/upgrade_210.html
 
@@ -58,7 +58,7 @@
 # 済み database/helpers.html
 # 済み database/index.html
 # 済み database/queries.html
-# database/results.html
+# 済み database/results.html
 # 済み database/table_data.html
 # 済み database/transactions.html
 # 済み database/utilities.html
