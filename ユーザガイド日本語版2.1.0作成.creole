@@ -111,7 +111,7 @@
 # 済み helpers/text_helper.html
 # 済み helpers/typography_helper.html
 # 済み helpers/url_helper.html
-# helpers/xml_helper.html
+# 済み helpers/xml_helper.html
 # 済み index.html
 # 済み installation/downloads.html
 # 済み installation/index.html
