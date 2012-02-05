@@ -25,10 +25,10 @@
 
 変更点 https://gist.github.com/1367006
 
-# changelog.html
+# 済み changelog.html
 # 済み database/active_record.html
 # 済み installation/downloads.html
-# installation/upgrade_203.html
+# 済み installation/upgrade_203.html
 # libraries/input.html
 # libraries/pagination.html
 
