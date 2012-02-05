@@ -53,3 +53,15 @@
 |ユーザ       |ユーザー        |              |
 |ヘルパー     |ヘルパ          |例外的な使用  |
 |ヘッダ       |ヘッダー        |              |
+
+== 外部Webページへのリンク
+* 日本語以外の外部ページへのリンクについては、公式の日本語訳ページへのリンクに改変する。\\
+公式の日本語訳ページが無い場合は、リンクは改変せず原文のままにする。
+
+{{{
+<a href="http://www.php.net/manual/en/intro.pdo.php" target="_blank">PDO</a>
+}}}
+↓
+{{{
+<a href="http://www.php.net/manual/ja/intro.pdo.php" target="_blank">PDO</a>
+}}}
