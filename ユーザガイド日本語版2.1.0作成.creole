@@ -29,8 +29,8 @@
 # 済み database/active_record.html
 # 済み installation/downloads.html
 # 済み installation/upgrade_203.html
-# libraries/input.html
-# libraries/pagination.html
+# 済み libraries/input.html
+# 済み libraries/pagination.html
 
 ==== 2011/11/02 本家をマージ ====
 
